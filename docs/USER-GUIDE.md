@@ -16,7 +16,7 @@ downloaded to a camera that takes one over ONVIF.
 > yet**, and the temporary-address commands described below have never been run on a real
 > network interface. Try a change on an idle camera on the bench before you use it on a
 > show. See [What has been checked](#what-has-been-checked). **Status: beta, released at
-> v0.2.0.**
+> v0.2.1.**
 >
 > This codebase was created with [Claude](https://claude.com/claude-code) (Anthropic),
 > directed and reviewed by a human author.

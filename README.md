@@ -209,8 +209,8 @@ trait. The engine, the UI and the CLI pick it up from `meerkat_drivers::all()`. 
 
 ## Status
 
-v0.2.0 is a beta. It adds the factory-login and firmware-page catalogue, and firmware install
-over ONVIF, to v0.1.0's discovery and addressing.
+v0.2.1 is a beta. It checks for local network access on a Mac when it starts. v0.2.0 added the
+factory-login and firmware-page catalogue, and firmware install over ONVIF.
 
 - **Never run against real cameras.** Every driver is written from the vendor's public
   documentation and tested against the simulator. The first real Panasonic, Sony and BirdDog
