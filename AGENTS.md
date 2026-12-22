@@ -168,6 +168,8 @@ through the same route, and `Engine::browser_url` does it for Open web UI. A dri
   silently denies a Finder-launched app all LAN traffic, and every camera looks absent. It
   never shows in development, because a process started from Terminal inherits Terminal's
   permission. Check a built bundle with `plutil -p Meerkat.app/Contents/Info.plist`.
+- `crates/permissions` is vendored from av-launcher (don't edit it here). `run()` calls it to
+  ask for local network access at launch, except in the demo.
 - `Http::upload` sends a GET before the POST to collect the digest challenge, so a large file
   is not sent once just to be told 401. The ONVIF driver gives the POST 120 s plus a second
   per 200 kB.

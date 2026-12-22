@@ -327,7 +327,18 @@ pub fn run() {
     } else {
         (Engine::new(meerkat_drivers::all(), meerkat_drivers::catalog()), None)
     };
-    app(tauri::Builder::default(), AppState { engine: Mutex::new(Arc::new(engine)), sim: Mutex::new(sim), staged: Mutex::new(None) })
+    // The demo's cameras are on loopback, which needs no permission.
+    let demo = sim.is_some();
+    let builder = tauri::Builder::default().setup(move |_| {
+        if !demo {
+            permissions::check_at_launch(&[permissions::Request::new(
+                permissions::Permission::LocalNetwork,
+                "Without it, Meerkat cannot find or set up any camera.",
+            )]);
+        }
+        Ok(())
+    });
+    app(builder, AppState { engine: Mutex::new(Arc::new(engine)), sim: Mutex::new(sim), staged: Mutex::new(None) })
         .build(tauri::generate_context!())
         .expect("error while starting Meerkat")
         .run(|app, event| {

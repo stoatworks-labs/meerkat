@@ -28,8 +28,9 @@ downloaded to a camera that takes one over ONVIF.
 Download the build for your computer from the project page or from the GitHub release:
 
 - **macOS:** the universal `.dmg` runs on Apple Silicon and Intel. Open it and drag Meerkat
-  to Applications. The first scan makes macOS ask whether Meerkat may find devices on your
-  local network: allow it, or every camera looks absent. If you said no, turn it back on in
+  to Applications. When it first opens, macOS asks whether Meerkat may find devices on your
+  local network: allow it, or every camera looks absent. If you said no, Meerkat reminds you
+  at the next launch; turn it back on in
   **System Settings → Privacy & Security → Local Network**.
 - **Windows:** the `-setup.exe` installer. It is not code-signed, so SmartScreen shows
   *Windows protected your PC*; choose **More info → Run anyway**. Windows Firewall may ask

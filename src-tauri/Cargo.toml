@@ -13,7 +13,7 @@ name = "meerkat_lib"
 crate-type = ["staticlib", "cdylib", "rlib"]
 
 [workspace]
-members = ["crates/meerkat-core", "crates/meerkat-drivers", "crates/meerkat-sim", "crates/meerkat-cli"]
+members = ["crates/meerkat-core", "crates/meerkat-drivers", "crates/meerkat-sim", "crates/meerkat-cli", "crates/permissions"]
 
 [build-dependencies]
 tauri-build = { version = "2", features = [] }
@@ -22,6 +22,7 @@ tauri-build = { version = "2", features = [] }
 meerkat-core = { path = "crates/meerkat-core" }
 meerkat-drivers = { path = "crates/meerkat-drivers" }
 meerkat-sim = { path = "crates/meerkat-sim" }
+permissions = { path = "crates/permissions" }
 tauri = { version = "2", features = [] }
 tauri-plugin-opener = "2"
 serde = { version = "1", features = ["derive"] }
