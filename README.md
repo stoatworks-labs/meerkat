@@ -209,7 +209,7 @@ trait. The engine, the UI and the CLI pick it up from `meerkat_drivers::all()`. 
 
 ## Status
 
-v0.2.1 is a beta. It checks for local network access on a Mac when it starts. v0.2.0 added the
+v0.2.2 is a beta. v0.2.1 added a check for local network access on a Mac at launch. v0.2.0 added the
 factory-login and firmware-page catalogue, and firmware install over ONVIF.
 
 - **Never run against real cameras.** Every driver is written from the vendor's public
